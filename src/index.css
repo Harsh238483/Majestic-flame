@@ -1,0 +1,230 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* E-commerce Design System - Modern gradients and colors */
+
+@layer base {
+  :root {
+    /* Gold & Metallic accents */
+    --gold: 48 63% 58%; /* approx #D4AF37 */
+    --gold-foreground: 0 0% 10%;
+    /* Brand Colors - Royal Purple Theme */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 48 63% 58%; /* Gold */
+    --primary-foreground: 0 0% 10%;
+    --primary-glow: 280 100% 70%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 48 63% 58%;
+    --accent-foreground: 0 0% 10%;
+
+    --royal: 267 57% 50%;
+    --royal-foreground: 0 0% 100%;
+    --royal-light: 267 57% 85%;
+    --royal-dark: 267 57% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 262 83% 58%;
+
+    /* E-commerce specific colors */
+    --success: 142 76% 36%;
+    --success-foreground: 210 40% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 222.2 84% 4.9%;
+    --info: 199 89% 48%;
+    --info-foreground: 210 40% 98%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(48 63% 58%), hsl(48 63% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(0 0% 8%), hsl(0 0% 12%));
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 0%), hsl(0 0% 0%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 4%), hsl(0 0% 8%));
+    --gradient-metal: linear-gradient(135deg, hsl(0 0% 6%), hsl(0 0% 10%) 20%, hsl(48 63% 35% / 0.2) 30%, hsl(0 0% 8%) 45%, hsl(0 0% 12%) 60%, hsl(48 63% 35% / 0.15) 70%, hsl(0 0% 8%) 85%, hsl(0 0% 6%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -2px hsl(0 0% 0% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.1), 0 10px 10px -5px hsl(0 0% 0% / 0.04);
+    --shadow-glow: 0 0 40px hsl(262 83% 58% / 0.3);
+    --shadow-metal: 0 0 40px hsl(48 63% 58% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+  /* 3D Animation Keyframes */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
+  }
+
+  @keyframes glow {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.8; }
+  }
+
+  @keyframes grid-move {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(50px, 50px); }
+  }
+
+  /* classic theme removed */
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .royal {
+    --background: 15 23% 10%;
+    --foreground: 267 100% 95%;
+    
+    --card: 15 23% 12%;
+    --card-foreground: 267 100% 95%;
+    
+    --popover: 15 23% 12%;
+    --popover-foreground: 267 100% 95%;
+    
+    --primary: 267 57% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 280 100% 70%;
+    
+    --secondary: 267 57% 25%;
+    --secondary-foreground: 267 100% 95%;
+    
+    --muted: 267 57% 25%;
+    --muted-foreground: 267 30% 65%;
+    
+    --accent: 267 57% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --border: 267 57% 25%;
+    --input: 267 57% 25%;
+    --ring: 267 57% 50%;
+    
+    /* Gradients for royal theme */
+    --gradient-primary: linear-gradient(135deg, hsl(267 57% 50%), hsl(280 100% 70%));
+    --gradient-secondary: linear-gradient(135deg, hsl(267 57% 25%), hsl(267 57% 35%));
+    --gradient-hero: linear-gradient(135deg, hsl(267 57% 50% / 0.2), hsl(280 100% 70% / 0.2));
+    --gradient-card: linear-gradient(145deg, hsl(15 23% 12%), hsl(267 57% 15%));
+    --gradient-metal: linear-gradient(135deg, hsl(0 0% 6%), hsl(0 0% 10%) 20%, hsl(48 63% 35% / 0.25) 30%, hsl(0 0% 8%) 45%, hsl(0 0% 12%) 60%, hsl(48 63% 35% / 0.2) 70%, hsl(0 0% 8%) 85%, hsl(0 0% 6%));
+    
+    /* Royal shadows */
+    --shadow-glow: 0 0 40px hsl(267 57% 50% / 0.4);
+    --shadow-metal: 0 0 40px hsl(48 63% 58% / 0.35);
+  }
+
+  .classic {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+
+    /* Classic: black accents on white */
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 8%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 0 0% 8%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 8%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 8%;
+    --sidebar-primary: 0 0% 8%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 8%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 0 0% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .animate-shimmer {
+    animation: shimmer 1.5s linear infinite;
+  }
+
+  @keyframes route-in {
+    0% { opacity: 0; transform: translateY(8px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .animate-route {
+    animation: route-in 400ms var(--transition-smooth);
+  }
+}
