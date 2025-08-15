@@ -142,9 +142,8 @@ export type Database = {
           media_url: string | null
           product_id: string
           rating: number
-          updated_at: string
           user_id: string
-          user_name: string
+          user_name: string | null
         }
         Insert: {
           comment?: string | null
@@ -154,9 +153,8 @@ export type Database = {
           media_url?: string | null
           product_id: string
           rating: number
-          updated_at?: string
           user_id: string
-          user_name: string
+          user_name?: string | null
         }
         Update: {
           comment?: string | null
@@ -166,9 +164,8 @@ export type Database = {
           media_url?: string | null
           product_id?: string
           rating?: number
-          updated_at?: string
           user_id?: string
-          user_name?: string
+          user_name?: string | null
         }
         Relationships: [
           {
@@ -184,7 +181,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "users"
             referencedColumns: ["id"]
-          }
+          },
         ]
       }
       wishlist_items: {
@@ -231,7 +228,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "products"
             referencedColumns: ["id"]
-          }
+          },
         ]
       }
     }

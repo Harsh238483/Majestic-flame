@@ -62,10 +62,10 @@ function FloatingParticles({ count = 100 }) {
 
 function FloatingGeometry() {
   const geometries = useMemo(() => [
-    { type: 'box', args: [1, 1, 1] as const },
-    { type: 'sphere', args: [0.5, 8, 8] as const },
-    { type: 'cylinder', args: [0.5, 0.5, 1, 8] as const },
-    { type: 'torus', args: [0.5, 0.2, 8, 16] as const }
+    { type: 'box', args: [1, 1, 1] },
+    { type: 'sphere', args: [0.5, 8, 8] },
+    { type: 'cylinder', args: [0.5, 0.5, 1, 8] },
+    { type: 'torus', args: [0.5, 0.2, 8, 16] }
   ], []);
 
   return (
@@ -83,10 +83,10 @@ function FloatingGeometry() {
           ]}
         >
           <mesh>
-            {geo.type === 'box' && <boxGeometry args={geo.args} />}
-            {geo.type === 'sphere' && <sphereGeometry args={geo.args} />}
-            {geo.type === 'cylinder' && <cylinderGeometry args={geo.args} />}
-            {geo.type === 'torus' && <torusGeometry args={geo.args} />}
+            {geo.type === 'box' && <boxGeometry args={geo.args as any} />}
+            {geo.type === 'sphere' && <sphereGeometry args={geo.args as any} />}
+            {geo.type === 'cylinder' && <cylinderGeometry args={geo.args as any} />}
+            {geo.type === 'torus' && <torusGeometry args={geo.args as any} />}
             <meshBasicMaterial 
               color="#FFD700" 
               transparent 
